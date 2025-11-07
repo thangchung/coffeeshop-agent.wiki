@@ -1,5 +1,10 @@
 # Introduction
 
+## Good code architecture
+
+- https://github.com/Azure-Samples/transactional-outbox-pattern => refactor to this structure, add CosmosDB (if need)
+- 
+
 ## Ideas
 
 - We might need using `devtunel` experiment: https://juliocasal.com/blog/test-any-webhook-locally-with-aspire-dev-tunnels
