@@ -3,6 +3,7 @@
 ## Good code architecture
 
 - https://github.com/Azure-Samples/transactional-outbox-pattern => refactor to this structure, add CosmosDB (if need)
+- https://github.com/mcollier/agentic_function => think about if you have some Azure Functions (some statesless with tools and some with workfloww)
 - 
 
 ## Ideas
