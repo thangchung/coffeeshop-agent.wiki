@@ -4,6 +4,9 @@ TODO
 
 ## References
 
+![](https://microsoft.github.io/multi-agent-reference-architecture/docs/reference-architecture/architecture.drawio.svg)
+
+Ref: https://microsoft.github.io/multi-agent-reference-architecture/docs/reference-architecture/Reference-Architecture.html
 
 ![](https://github.com/GoogleCloudPlatform/agent-starter-pack/blob/main/docs/images/ags_high_level_architecture.png)
 
