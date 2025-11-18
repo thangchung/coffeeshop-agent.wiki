@@ -3,7 +3,7 @@
 ## Good code architecture
 
 - https://github.com/Azure-Samples/transactional-outbox-pattern => refactor to this structure, add CosmosDB (if need)
-   - Async request-reply pattern for agent long-running: https://github.com/thangchung/Azure-Samples-app-service-agent-framework-travel-agent-dotnet, and https://github.com/Azure-Samples/app-service-maf-openai-travel-agent-dotnet
+   - Async request-reply pattern for agent long-running: https://learn.microsoft.com/en-gb/azure/architecture/patterns/async-request-reply. Sample codes: https://github.com/thangchung/Azure-Samples-app-service-agent-framework-travel-agent-dotnet, and https://github.com/Azure-Samples/app-service-maf-openai-travel-agent-dotnet
    - Scheduler Agent Supervisor (SAS) pattern for agent checkpoint and resume: https://vasters.com/archive/Cloud-Architecture-The-Scheduler-Agent-Supervisor-Pattern.html and https://learn.microsoft.com/en-us/azure/architecture/patterns/scheduler-agent-supervisor
 - https://github.com/mcollier/agentic_function => think about if you have some Azure Functions (some statesless with tools and some with workfloww)
 - RAG and other utilities in this https://github.com/lofcz/LlmTornado
