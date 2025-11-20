@@ -9,6 +9,11 @@
 - RAG and other utilities in this https://github.com/lofcz/LlmTornado
 - 
 
+## Real samples using MAF workflow
+
+- https://github.com/vicperdana/SemantiClip/blob/feature/agent-framework-migration/SemanticClip.Services/Services/VideoProcessingService.cs#L111
+- 
+
 ## Ideas
 
 - We might need using `devtunel` experiment: https://juliocasal.com/blog/test-any-webhook-locally-with-aspire-dev-tunnels
