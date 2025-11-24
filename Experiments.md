@@ -7,6 +7,7 @@
    - Scheduler Agent Supervisor (SAS) pattern for agent checkpoint and resume: https://vasters.com/archive/Cloud-Architecture-The-Scheduler-Agent-Supervisor-Pattern.html and https://learn.microsoft.com/en-us/azure/architecture/patterns/scheduler-agent-supervisor
 - https://github.com/mcollier/agentic_function => think about if you have some Azure Functions (some statesless with tools and some with workfloww)
 - RAG and other utilities in this https://github.com/lofcz/LlmTornado
+- Prompting samples: https://github.com/microsoft/spec-to-agents/tree/main/src/spec_to_agents/prompts
 - 
 
 ## Real samples using MAF workflow
