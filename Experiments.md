@@ -19,6 +19,21 @@
 
 - We might need using `devtunel` experiment: https://juliocasal.com/blog/test-any-webhook-locally-with-aspire-dev-tunnels
 
+- openlit experiment: https://github.com/openlit/openlit/blob/main/docker-compose.yml
+
+```sh
+# https://docs.openlit.io/latest/sdk/integrations/sarvam#via-environment-variables
+# Configure via environment variables
+export OTEL_SERVICE_NAME=my-ai-app
+export OTEL_DEPLOYMENT_ENVIRONMENT=production
+export OTEL_EXPORTER_OTLP_ENDPOINT=YOUR_OTEL_ENDPOINT
+
+# Run with zero code changes
+openlit-instrument python your_app.py
+```
+
+=> can we run it on .NET Aspire (might not)
+
 - Convert the backend to .NET/C#, keep the same API (vibe code to generate contract test API might help): https://github.com/AzureManagedRedis/semantic-caching-demo-and-calculator
   - More about handle Memory context with MAF: https://github.com/AzureManagedRedis/agent-framework-travel-assistant/blob/main/how-it-works.md
   - .NET port: https://github.com/thangchung/semantic-caching-demo
