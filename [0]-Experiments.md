@@ -17,7 +17,7 @@
 
 ## Ideas
 
-- Context Engineering with Agent Scratchpad: https://github.com/microsoft/ai-agents-for-beginners/blob/main/12-context-engineering/code_samples/12-chat_summarization.ipynb
+- Context Engineering with Agent Scratchpad: https://github.com/microsoft/ai-agents-for-beginners/blob/main/12-context-engineering/code_samples/12-chat_summarization.ipynb, and some of the research on the alternative of scratchpad: https://share.google/aimode/BX79CJBeUJbmoRnS3
 
 - We might need using `devtunel` experiment: https://juliocasal.com/blog/test-any-webhook-locally-with-aspire-dev-tunnels
 
