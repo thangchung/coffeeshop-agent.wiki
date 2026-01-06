@@ -2,9 +2,10 @@
 
 ## Good code architecture
 
-- https://github.com/Azure-Samples/transactional-outbox-pattern => refactor to this structure, add CosmosDB (if need)
+- https://github.com/Azure-Samples/transactional-outbox-pattern [1] => refactor to this structure, add CosmosDB (if need). And this is a Vertical Sliding good structure as well: https://github.com/SSWConsulting/SSW.VerticalSliceArchitecture [2]
    - Async request-reply pattern for agent long-running: https://learn.microsoft.com/en-gb/azure/architecture/patterns/async-request-reply. Sample codes: https://github.com/thangchung/Azure-Samples-app-service-agent-framework-travel-agent-dotnet, and https://github.com/Azure-Samples/app-service-maf-openai-travel-agent-dotnet
    - Scheduler Agent Supervisor (SAS) pattern for agent checkpoint and resume: https://vasters.com/archive/Cloud-Architecture-The-Scheduler-Agent-Supervisor-Pattern.html and https://learn.microsoft.com/en-us/azure/architecture/patterns/scheduler-agent-supervisor
+   - What if we can write the Skills with this structure ([1]+[2])?
 - https://github.com/mcollier/agentic_function => think about if you have some Azure Functions (some statesless with tools and some with workfloww)
 - RAG and other utilities in this https://github.com/lofcz/LlmTornado
 - Prompting samples: https://github.com/microsoft/spec-to-agents/tree/main/src/spec_to_agents/prompts
